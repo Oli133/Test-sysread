@@ -1,0 +1,3 @@
+-keep class com.asnidev.sysreadout.monitor.IShellService { *; }
+-keep class com.asnidev.sysreadout.monitor.IShellService$Stub { *; }
+-keep class com.asnidev.sysreadout.monitor.ShellService { *; }

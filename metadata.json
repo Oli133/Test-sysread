@@ -1,0 +1,5 @@
+{
+  "name": "SysReadout Launcher",
+  "description": "A minimal terminal launcher that turns your home screen into a live system monitor with optional CRT phosphor effects, 52 telemetry rows, and instant app search.",
+  "requestFramePermissions": []
+}
